@@ -729,6 +729,7 @@ class _CameraExampleHomeState extends State<CameraExampleHome>
 
   void onTakePictureButtonPressed() {
     takePicture().then((XFile? file) {
+      print("take pic");
       if (mounted) {
         setState(() {
           imageFile = file;
